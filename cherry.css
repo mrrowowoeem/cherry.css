@@ -438,3 +438,20 @@ input[type="button"]:hover {
     background: #A51940;
     color: #FDF8F4;
 }
+
+/* Borderless GIF */
+.nat-gif {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    width: 230px;
+    margin: 10px auto 0;
+    mix-blend-mode: multiply;
+}
+
+/* Remove GIF hover effect */
+.nat-gif:hover {
+    transform: none !important;
+}
