@@ -1,0 +1,209 @@
+
+/* CHERRY CREAM THEME */
+
+/* Page background */
+body {
+    background: #DAD0C6 !important;
+    color: #30282F;
+    font-family: Georgia, serif;
+}
+
+/* Main container */
+.container.main {
+    background: #FDF8F4;
+    border: 1px solid #7A6E6E;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #30282F20;
+}
+
+/* Main content and sidebar */
+.col-md-9, .sidebar {
+    background: #FDF8F4;
+    color: #30282F;
+}
+
+/* Top navigation */
+.topbar {
+    background: #30282F;
+    color: #FDF8F4;
+    border: none;
+}
+
+.navbar {
+    background: #A51940;
+    border: none;
+    border-radius: 8px;
+}
+
+.navbar li a {
+    color: #FDF8F4 !important;
+}
+
+.navbar li a:hover {
+    background: #30282F !important;
+}
+
+/* Links */
+a {
+    color: #A51940;
+}
+
+a:hover {
+    color: #7A6E6E;
+    text-decoration: none;
+}
+
+.topbar a {
+    color: #FDF8F4 !important;
+}
+
+/* Headings */
+h1 {
+    color: #A51940;
+    text-align: center;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+h2, h3, h4 {
+    color: #A51940;
+}
+
+/* Sidebar boxes */
+.panel {
+    background: #DAD0C6 !important;
+    border: 1px solid #7A6E6E !important;
+    border-radius: 10px;
+    box-shadow: none !important;
+}
+
+/* Tables */
+.table {
+    background: #FDF8F4;
+    border: 1px solid #DAD0C6;
+    border-radius: 8px;
+}
+
+.table .top,
+.table .bottom,
+.table th {
+    background: #A51940 !important;
+    color: #FDF8F4 !important;
+}
+
+.table .top a,
+.table .bottom a {
+    color: #FDF8F4 !important;
+}
+
+.table .left {
+    background: #DAD0C6;
+    color: #30282F;
+}
+
+.table .right {
+    background: #FDF8F4;
+    color: #30282F;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background: #EDE5DE;
+}
+
+/* Energy and progress bars */
+.progress {
+    background: #DAD0C6;
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+.progress-bar {
+    background: #A51940 !important;
+    color: #FDF8F4;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="button"],
+.btn {
+    background: #A51940 !important;
+    color: #FDF8F4 !important;
+    border: 1px solid #A51940 !important;
+    border-radius: 6px;
+    text-shadow: none;
+    box-shadow: none;
+}
+
+.btn:hover,
+input[type="submit"]:hover {
+    background: #30282F !important;
+}
+
+/* Text fields */
+textarea,
+select,
+input[type="text"] {
+    background: #FDF8F4;
+    color: #30282F;
+    border: 1px solid #7A6E6E;
+    border-radius: 5px;
+}
+
+/* Breadcrumbs */
+.breadcrumb {
+    background: #DAD0C6;
+    border-radius: 6px;
+}
+
+/* Alerts */
+.alert {
+    background: #EDE5DE;
+    color: #30282F;
+    border: 1px solid #DAD0C6;
+}
+
+/* Den and cave boxes */
+.cave-grid,
+.mound-grid {
+    background: #DAD0C6;
+    border: 1px solid #7A6E6E;
+    border-radius: 8px;
+}
+
+/* Custom bio */
+.nat-bio {
+    max-width: 420px;
+    margin: 25px auto;
+    padding: 25px 15px;
+    background: #FDF8F4;
+    border: 1px solid #DAD0C6;
+    border-top: 3px solid #A51940;
+    border-radius: 12px;
+    text-align: center;
+    color: #30282F;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.nat-name {
+    color: #A51940;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.nat-divider {
+    width: 65%;
+    border: none;
+    border-top: 1px solid #DAD0C6;
+    margin: 12px auto;
+}
+
+.nat-gif {
+    display: block;
+    width: 210px;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto 0;
+    border: 2px solid #DAD0C6;
+    border-radius: 8px;
+}
