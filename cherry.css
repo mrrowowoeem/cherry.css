@@ -1,424 +1,174 @@
 
-/* CHERRY CREAM THEME */
+/* DARK CHERRY THEME */
 
-/* Page background */
 body {
-    background: #DAD0C6 !important;
+    background: repeating-linear-gradient(
+        90deg, #30282F 0 35px, #352D34 35px 70px
+    ) !important;
     color: #30282F;
     font-family: Georgia, serif;
 }
 
-/* Main container */
 .container.main {
-    background: #FDF8F4;
-    border: 1px solid #7A6E6E;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px #30282F20;
+    background: #FDF8F4 !important;
+    border: 4px double #A51940;
+    border-radius: 16px;
+    box-shadow: 0 0 30px #0004;
 }
 
-/* Main content and sidebar */
 .col-md-9, .sidebar {
     background: #FDF8F4;
-    color: #30282F;
 }
 
-/* Top navigation */
 .topbar {
     background: #30282F;
     color: #FDF8F4;
-    border: none;
 }
 
-.navbar {
-    background: #A51940;
-    border: none;
-    border-radius: 8px;
-}
-
-.navbar li a {
+.navbar, .table .top, .table .bottom,
+.table th {
+    background: linear-gradient(
+        90deg, #77132F, #A51940, #77132F
+    ) !important;
     color: #FDF8F4 !important;
 }
 
-.navbar li a:hover {
-    background: #30282F !important;
+.navbar a, .topbar a,
+.table .top a, .table .bottom a {
+    color: #FDF8F4 !important;
 }
 
-/* Links */
+.navbar {
+    border-radius: 8px;
+    border: none;
+}
+
 a {
     color: #A51940;
 }
 
 a:hover {
     color: #7A6E6E;
-    text-decoration: none;
 }
 
-.topbar a {
-    color: #FDF8F4 !important;
-}
-
-/* Headings */
-h1 {
+h1, h2, h3, h4 {
     color: #A51940;
-    text-align: center;
-    font-size: 30px;
+    font-family: Georgia, serif;
     letter-spacing: 2px;
 }
 
-h2, h3, h4 {
-    color: #A51940;
+h1 {
+    text-align: center;
 }
 
-/* Sidebar boxes */
-.panel {
+h1::before, h1::after {
+    content: " ❦ ";
+}
+
+.panel, .cave-grid, .mound-grid {
     background: #DAD0C6 !important;
-    border: 1px solid #7A6E6E !important;
+    border: 3px double #A51940 !important;
     border-radius: 10px;
-    box-shadow: none !important;
+    box-shadow: none;
 }
 
-/* Tables */
 .table {
     background: #FDF8F4;
-    border: 1px solid #DAD0C6;
+    border: 1px solid #A51940;
     border-radius: 8px;
-}
-
-.table .top,
-.table .bottom,
-.table th {
-    background: #A51940 !important;
-    color: #FDF8F4 !important;
-}
-
-.table .top a,
-.table .bottom a {
-    color: #FDF8F4 !important;
 }
 
 .table .left {
     background: #DAD0C6;
-    color: #30282F;
 }
 
 .table .right {
     background: #FDF8F4;
-    color: #30282F;
 }
 
-.table-striped > tbody > tr:nth-of-type(odd) {
-    background: #EDE5DE;
+.btn, input[type="submit"],
+input[type="button"] {
+    background: #A51940 !important;
+    color: #FDF8F4 !important;
+    border: none !important;
+    border-radius: 6px;
+    text-shadow: none;
+    transition: 0.2s;
 }
 
-/* Energy and progress bars */
+.btn:hover, input[type="submit"]:hover {
+    background: #30282F !important;
+}
+
 .progress {
     background: #DAD0C6;
-    border-radius: 6px;
-    box-shadow: none;
+    border-radius: 20px;
 }
 
 .progress-bar {
     background: #A51940 !important;
-    color: #FDF8F4;
 }
 
-/* Buttons */
-input[type="submit"],
-input[type="button"],
-.btn {
-    background: #A51940 !important;
-    color: #FDF8F4 !important;
-    border: 1px solid #A51940 !important;
-    border-radius: 6px;
-    text-shadow: none;
-    box-shadow: none;
-}
-
-.btn:hover,
-input[type="submit"]:hover {
-    background: #30282F !important;
-}
-
-/* Text fields */
-textarea,
-select,
-input[type="text"] {
+textarea, select, input[type="text"] {
     background: #FDF8F4;
     color: #30282F;
     border: 1px solid #7A6E6E;
     border-radius: 5px;
 }
 
-/* Breadcrumbs */
-.breadcrumb {
+.breadcrumb, .alert {
     background: #DAD0C6;
-    border-radius: 6px;
 }
 
-/* Alerts */
-.alert {
-    background: #EDE5DE;
-    color: #30282F;
-    border: 1px solid #DAD0C6;
-}
+/* SMALL BIO */
 
-/* Den and cave boxes */
-.cave-grid,
-.mound-grid {
-    background: #DAD0C6;
-    border: 1px solid #7A6E6E;
-    border-radius: 8px;
-}
-
-/* Custom bio */
 .nat-bio {
-    max-width: 420px;
-    margin: 25px auto;
-    padding: 25px 15px;
-    background: #FDF8F4;
-    border: 1px solid #DAD0C6;
-    border-top: 3px solid #A51940;
+    max-width: 350px;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 15px auto;
+    padding: 15px;
+    background: linear-gradient(
+        145deg, #FDF8F4, #EFE5DE
+    );
+    border: 4px double #A51940;
     border-radius: 12px;
     text-align: center;
-    color: #30282F;
-    font-size: 14px;
-    line-height: 1.9;
+    line-height: 1.5 !important;
+    white-space: normal !important;
+}
+
+.nat-bio br {
+    display: none !important;
 }
 
 .nat-name {
     color: #A51940;
-    font-size: 25px;
-    letter-spacing: 2px;
+    font-size: 26px;
+    margin: 0 0 8px;
+    padding: 0;
 }
 
 .nat-divider {
     width: 65%;
-    border: none;
-    border-top: 1px solid #DAD0C6;
-    margin: 12px auto;
+    border: 0;
+    border-top: 1px solid #A51940;
+    margin: 8px auto;
 }
 
 .nat-gif {
     display: block;
-    width: 210px;
+    width: 180px;
     max-width: 100%;
     height: auto;
-    margin: 15px auto 0;
-    border: 2px solid #DAD0C6;
-    border-radius: 8px;
+    margin: 5px auto 0;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    mix-blend-mode: multiply;
 }
 
-/* ========================== */
-/* DARK CHERRY - THEME UPGRADE */
-/* ========================== */
-
-/* Elegant striped background */
-body {
-    background: repeating-linear-gradient(
-        90deg,
-        #30282F 0px,
-        #30282F 35px,
-        #352D34 35px,
-        #352D34 70px
-    ) !important;
-}
-
-/* Main page frame */
-.container.main {
-    background: #FDF8F4 !important;
-    border: 4px double #A51940 !important;
-    border-radius: 16px;
-    box-shadow: 0 0 30px #00000045;
-}
-
-/* Navigation */
-.navbar {
-    background: linear-gradient(
-        135deg, #77132F, #A51940, #861333
-    ) !important;
-    border: 1px solid #DAD0C6 !important;
-    border-radius: 8px;
-    box-shadow: 0 3px 8px #30282F30;
-}
-
-.navbar li a {
-    letter-spacing: 1px;
-    transition: 0.2s ease;
-}
-
-.navbar li a:hover {
-    background: #30282F !important;
-    color: #FDF8F4 !important;
-}
-
-/* Decorative headings */
-h1 {
-    font-family: Georgia, serif;
-    font-weight: normal;
-    font-size: 35px;
-    letter-spacing: 4px;
-    color: #A51940;
-    padding: 15px 0;
-}
-
-h1::before {
-    content: "❦ ";
-}
-
-h1::after {
-    content: " ❦";
-}
-
-h2, h3, h4 {
-    font-family: Georgia, serif;
-    letter-spacing: 1px;
-}
-
-/* Sidebar */
-.sidebar {
-    background: #FDF8F4 !important;
-}
-
-.sidebar .panel {
-    background: linear-gradient(
-        145deg, #FDF8F4, #DAD0C6
-    ) !important;
-    border: 3px double #A51940 !important;
-    border-radius: 12px;
-    padding: 12px;
-    box-shadow: 0 3px 6px #30282F15 !important;
-}
-
-/* Table styling */
-.table {
-    border: 1px solid #A51940 !important;
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-.table .top,
-.table .bottom,
-.table th {
-    background: linear-gradient(
-        90deg, #77132F, #A51940, #77132F
-    ) !important;
-    color: #FDF8F4 !important;
-    letter-spacing: 1px;
-    padding: 10px;
-}
-
-.table .left {
-    background: #DAD0C6 !important;
-}
-
-.table .right {
-    background: #FDF8F4 !important;
-}
-
-.table-striped > tbody > tr:nth-of-type(odd) {
-    background: #EFE5DE !important;
-}
-
-/* Buttons */
-.btn,
-input[type="submit"],
-input[type="button"] {
-    background: linear-gradient(
-        135deg, #A51940, #77132F
-    ) !important;
-    border: 1px solid #77132F !important;
-    color: #FDF8F4 !important;
-    border-radius: 7px;
-    letter-spacing: 0.5px;
-    transition: 0.2s ease;
-}
-
-.btn:hover,
-input[type="submit"]:hover,
-input[type="button"]:hover {
-    background: #30282F !important;
-    box-shadow: 0 3px 6px #30282F30;
-    transform: translateY(-1px);
-}
-
-/* Progress bars */
-.progress {
-    background: #DAD0C6 !important;
-    border: 1px solid #7A6E6E;
-    border-radius: 20px;
-    overflow: hidden;
-}
-
-.progress-bar {
-    background: linear-gradient(
-        90deg, #77132F, #A51940, #C34A65
-    ) !important;
-    border-radius: 20px;
-}
-
-/* Cave and mound cards */
-.cave-grid,
-.mound-grid {
-    background: #DAD0C6 !important;
-    border: 3px double #A51940 !important;
-    border-radius: 10px;
-    transition: 0.2s ease;
-}
-
-.cave-grid:hover,
-.mound-grid:hover {
-    background: #F5E9E5 !important;
-    box-shadow: 0 3px 8px #30282F20;
-}
-
-/* Custom bio */
-.nat-bio {
-    max-width: 430px;
-    padding: 30px 20px;
-    margin: 30px auto;
-    background: linear-gradient(
-        145deg, #FDF8F4, #EFE5DE
-    ) !important;
-    border: 4px double #A51940 !important;
-    border-radius: 16px;
-    box-shadow: 0 5px 15px #30282F15;
-}
-
-.nat-name {
-    font-size: 32px;
-    color: #A51940;
-    letter-spacing: 3px;
-}
-
-.nat-divider {
-    border: none;
-    overflow: visible;
-    height: 20px;
-    margin: 15px auto;
-    text-align: center;
-}
-
-.nat-divider::after {
-    content: "──── ୨୧ ────";
-    color: #A51940;
-    font-size: 15px;
-}
-
-.nat-gif {
-    width: 230px;
-    padding: 4px;
-    background: #FDF8F4;
-    border: 3px double #A51940;
-    border-radius: 12px;
-    box-shadow: 0 4px 10px #30282F25;
-    transition: 0.3s ease;
-}
-
-.nat-gif:hover {
-    transform: scale(1.03);
-}
-
-/* Custom scrollbar */
 ::-webkit-scrollbar {
     width: 9px;
 }
@@ -429,29 +179,10 @@ input[type="button"]:hover {
 
 ::-webkit-scrollbar-thumb {
     background: #A51940;
-    border: 2px solid #30282F;
     border-radius: 10px;
 }
 
-/* Highlighted text */
 ::selection {
     background: #A51940;
     color: #FDF8F4;
-}
-
-/* Borderless GIF */
-.nat-gif {
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-    border-radius: 0 !important;
-    padding: 0 !important;
-    width: 230px;
-    margin: 10px auto 0;
-    mix-blend-mode: multiply;
-}
-
-/* Remove GIF hover effect */
-.nat-gif:hover {
-    transform: none !important;
 }
