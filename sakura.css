@@ -268,3 +268,18 @@ textarea, select, input[type="text"] {
     background: var(--pink);
     color: var(--dark);
 }
+
+/* Remove oversized cursor */
+html, body, body * {
+    cursor: auto !important;
+}
+
+a, a *, button, .btn {
+    cursor: pointer !important;
+}
+
+/* Pink Lioden logo */
+img[src*="logo-full-2.png"] {
+    filter: grayscale(1) sepia(1)
+    saturate(2) hue-rotate(285deg) !important;
+}
