@@ -207,3 +207,234 @@ input[type="text"] {
     border: 2px solid #DAD0C6;
     border-radius: 8px;
 }
+
+/* ========================== */
+/* DARK CHERRY - THEME UPGRADE */
+/* ========================== */
+
+/* Elegant striped background */
+body {
+    background: repeating-linear-gradient(
+        90deg,
+        #30282F 0px,
+        #30282F 35px,
+        #352D34 35px,
+        #352D34 70px
+    ) !important;
+}
+
+/* Main page frame */
+.container.main {
+    background: #FDF8F4 !important;
+    border: 4px double #A51940 !important;
+    border-radius: 16px;
+    box-shadow: 0 0 30px #00000045;
+}
+
+/* Navigation */
+.navbar {
+    background: linear-gradient(
+        135deg, #77132F, #A51940, #861333
+    ) !important;
+    border: 1px solid #DAD0C6 !important;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px #30282F30;
+}
+
+.navbar li a {
+    letter-spacing: 1px;
+    transition: 0.2s ease;
+}
+
+.navbar li a:hover {
+    background: #30282F !important;
+    color: #FDF8F4 !important;
+}
+
+/* Decorative headings */
+h1 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 35px;
+    letter-spacing: 4px;
+    color: #A51940;
+    padding: 15px 0;
+}
+
+h1::before {
+    content: "❦ ";
+}
+
+h1::after {
+    content: " ❦";
+}
+
+h2, h3, h4 {
+    font-family: Georgia, serif;
+    letter-spacing: 1px;
+}
+
+/* Sidebar */
+.sidebar {
+    background: #FDF8F4 !important;
+}
+
+.sidebar .panel {
+    background: linear-gradient(
+        145deg, #FDF8F4, #DAD0C6
+    ) !important;
+    border: 3px double #A51940 !important;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 3px 6px #30282F15 !important;
+}
+
+/* Table styling */
+.table {
+    border: 1px solid #A51940 !important;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table .top,
+.table .bottom,
+.table th {
+    background: linear-gradient(
+        90deg, #77132F, #A51940, #77132F
+    ) !important;
+    color: #FDF8F4 !important;
+    letter-spacing: 1px;
+    padding: 10px;
+}
+
+.table .left {
+    background: #DAD0C6 !important;
+}
+
+.table .right {
+    background: #FDF8F4 !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background: #EFE5DE !important;
+}
+
+/* Buttons */
+.btn,
+input[type="submit"],
+input[type="button"] {
+    background: linear-gradient(
+        135deg, #A51940, #77132F
+    ) !important;
+    border: 1px solid #77132F !important;
+    color: #FDF8F4 !important;
+    border-radius: 7px;
+    letter-spacing: 0.5px;
+    transition: 0.2s ease;
+}
+
+.btn:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+    background: #30282F !important;
+    box-shadow: 0 3px 6px #30282F30;
+    transform: translateY(-1px);
+}
+
+/* Progress bars */
+.progress {
+    background: #DAD0C6 !important;
+    border: 1px solid #7A6E6E;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: linear-gradient(
+        90deg, #77132F, #A51940, #C34A65
+    ) !important;
+    border-radius: 20px;
+}
+
+/* Cave and mound cards */
+.cave-grid,
+.mound-grid {
+    background: #DAD0C6 !important;
+    border: 3px double #A51940 !important;
+    border-radius: 10px;
+    transition: 0.2s ease;
+}
+
+.cave-grid:hover,
+.mound-grid:hover {
+    background: #F5E9E5 !important;
+    box-shadow: 0 3px 8px #30282F20;
+}
+
+/* Custom bio */
+.nat-bio {
+    max-width: 430px;
+    padding: 30px 20px;
+    margin: 30px auto;
+    background: linear-gradient(
+        145deg, #FDF8F4, #EFE5DE
+    ) !important;
+    border: 4px double #A51940 !important;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px #30282F15;
+}
+
+.nat-name {
+    font-size: 32px;
+    color: #A51940;
+    letter-spacing: 3px;
+}
+
+.nat-divider {
+    border: none;
+    overflow: visible;
+    height: 20px;
+    margin: 15px auto;
+    text-align: center;
+}
+
+.nat-divider::after {
+    content: "──── ୨୧ ────";
+    color: #A51940;
+    font-size: 15px;
+}
+
+.nat-gif {
+    width: 230px;
+    padding: 4px;
+    background: #FDF8F4;
+    border: 3px double #A51940;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #30282F25;
+    transition: 0.3s ease;
+}
+
+.nat-gif:hover {
+    transform: scale(1.03);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #30282F;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #A51940;
+    border: 2px solid #30282F;
+    border-radius: 10px;
+}
+
+/* Highlighted text */
+::selection {
+    background: #A51940;
+    color: #FDF8F4;
+}
